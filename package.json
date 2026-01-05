@@ -1,5 +1,5 @@
 {
-  "name": "trae-openspec-mcp",
+  "name": "@iflow-mcp/leon30083_trae_openspec_mcp",
   "version": "0.1.0",
   "description": "Trae-OpenSpec MCP服务器 - 零命令行的OpenSpec项目创建和管理工具",
   "main": "mcp-server.js",
